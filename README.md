@@ -1,1 +1,0 @@
-# rozetka_analyzer
